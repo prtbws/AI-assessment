@@ -10,14 +10,13 @@ C++ solver and solution validator for the disaster-relief helicopter routing ass
 
 ## Build
 ```bash
-g++ -O2 -std=c++17 main.cpp -o main
-g++ -O2 -std=c++17 validator.cpp -o validator
+python --version
 ```
 
 ## Usage
 Run the solver:
 ```bash
-.\main.exe <input_file> <output_file> [mode]
+python main.py <input_file> <output_file> [mode]
 ```
 Available modes:
 - `auto` *(default)* — Runs A* (on small instances with `V <= 6` and `H <= 4`), Branch & Bound, and Local Search within the input time limit.
@@ -27,15 +26,15 @@ Available modes:
 
 Validate an output:
 ```bash
-.\validator.exe <input_file> <output_file>
+python validator.py <input_file> <output_file>
 ```
 
 ## Try
 
 ```bash
-.\main.exe input.txt output.txt    
+python main.py input.txt output.txt    
 ```
 
 ```bash
-.\validator.exe input.txt output.txt   
+python validator.py input.txt output.txt   
 ```
