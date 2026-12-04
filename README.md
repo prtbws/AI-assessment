@@ -3,8 +3,8 @@
 C++ solver and solution validator for the disaster-relief helicopter routing assignment.
 
 ## Files
-- `main.cpp` — Solver supporting Local Search (Simulated Annealing), Branch & Bound, A*, and an `auto` mode.
-- `validator.cpp` — Verifies constraints (capacities, distances, demand caps) and computes the final score.
+- `main.py` — Solver supporting Local Search (Simulated Annealing), Branch & Bound, A*, and an `auto` mode.
+- `validator.py` — Verifies constraints (capacities, distances, demand caps) and computes the final score.
 - `input.txt` / `output.txt` — Sample problem instance and output.
 - `writeup.txt` — Short summary of the formulation, algorithms, and test results.
 
