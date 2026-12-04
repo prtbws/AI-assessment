@@ -30,12 +30,12 @@ Validate an output:
 .\validator.exe <input_file> <output_file>
 ```
 
-## Example
+## Try
 
 ```bash
-(base) PS C:\IIITDMK\Sem 3\AI\AI Assignment> g++ -O2 -std=c++17 -o main main.cpp
->> g++ -O2 -std=c++17 -o validator validator.cpp
->> 
-(base) PS C:\IIITDMK\Sem 3\AI\AI Assignment> .\main.exe input.txt output.txt    
-(base) PS C:\IIITDMK\Sem 3\AI\AI Assignment> .\validator.exe input.txt output.txt   
+.\main.exe input.txt output.txt    
+```
+
+```bash
+.\validator.exe input.txt output.txt   
 ```

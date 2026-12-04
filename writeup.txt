@@ -10,20 +10,16 @@ Branch and Bound – ignores solution paths which are unlikely to lead to an imp
 A Search – applies a heuristic to identify and explore the most favourable solutions before others.
 Auto Mode – allows the computer to decide which problem solving method to apply.
 
-Results
-
-Test case | Local Search | Branch & Bound | A
-------    |----------    |----------      |----------
-Small     | 18260.00     | 18260.00       | 18260.00
-Medium    | 32549.31     | 32541.84       | 13143.84
-Large     | 142275.67    | 142374.67      | 9267.33
 
 Analysis
 
-Having analysed these methods I concluded that both Local Search and Branch & Bound provide good results for large test cases. Similarly, A is effective for small test cases but its effectiveness reduces for larger ones.
+Having analysed these methods I concluded that both Local Search and Branch & Bound provide good results for large test cases. Similarly, A* is effective for small test cases but its effectiveness reduces for larger ones.
+
+=====================================================================================
 
 AI Support
 
 Gemini was used to help me to develop my ideas and to further my knowledge of coding. However, I independently authored the code.
 
 Gemini: https://gemini.google.com/app
+Reference Book : https://repo.darmajaya.ac.id/4836/1/Stuart%20Russell%2C%20Peter%20Norvig-Artificial%20Intelligence_%20A%20Modern%20Approach-Prentice%20Hall%20%28%20PDFDrive%20%29.pdf
